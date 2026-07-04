@@ -1,0 +1,6 @@
+{
+  "name": "Enterprise Employee Management System",
+  "description": "A production-grade, enterprise-ready HRMS platform featuring an interactive live portal and a complete Java Spring Boot 3, Hibernate, Security (JWT), MySQL, and Docker architecture workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
